@@ -46,3 +46,19 @@ custom components as functions, So we will start with a functional component. On
                  
 ```
 
+3. now we just need to add this component to our nav, add these lines into `PROJECT/components/navigation/index.jsx`:
+```javascript:jsx
+    <LinkContainer to='/todos'>
+        <NavItem>
+            Todos
+        </NavItem>
+    </LinkContainer>
+```
+
+4. and finally add it to our app, add these lines to `PROJECT/components/app/index.jsx`:
+```javascript:jsx
+    <Route path='/todos' render={props =>(
+        <TodoList />
+    )}>
+```
+ and all done
