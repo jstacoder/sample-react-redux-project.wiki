@@ -23,7 +23,7 @@ custom components as functions, So we will start with a functional component. On
 2. now add an `index.jsx` file with our basic page, i will use `react-bootstrap` to make it look nice
 
 `PROJECT/src/components/todos/index.jsx`
-```javascript:jsx
+```JSX
     import React from 'react';
     import { 
         Grid, Row, Col, Well, 
@@ -47,7 +47,7 @@ custom components as functions, So we will start with a functional component. On
 ```
 
 3. now we just need to add this component to our nav, add these lines into `PROJECT/components/navigation/index.jsx`:
-```javascript:jsx
+```JSX
     <LinkContainer to='/todos'>
         <NavItem>
             Todos
