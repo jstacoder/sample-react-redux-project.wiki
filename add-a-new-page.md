@@ -1,4 +1,4 @@
-#how to add a new page
+# how to add a new page
 
 To add a new page it takes a few steps:
 1. you need to define a Component for the page, either functional or classical
@@ -10,7 +10,7 @@ To add a new page it takes a few steps:
 So lets walk through adding a page with a little task manager, to get an idea of adding a page as well as adding
 things to the redux store.
 
-##Defining a component
+## Defining a component
 
 In the react documentation it says unless you need lifecycle hooks, or state management (outside of redux) you should define your
 custom components as functions, So we will start with a functional component. Once we need a class, it is very easy to convert. 
@@ -56,7 +56,7 @@ custom components as functions, So we will start with a functional component. On
 ```
 
 4. and finally add it to our app, add these lines to `PROJECT/components/app/index.jsx`:
-```javascript:jsx
+```JSX
     <Route path='/todos' render={props =>(
         <TodoList />
     )}>
